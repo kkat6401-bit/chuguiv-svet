@@ -3,8 +3,8 @@
  "queue": "4.1",
  "locality": "Чугуев",
  "tz": "Europe/Kyiv",
- "generatedAt": "2026-12-04T03:27:40.087Z",
- "lastSuccessAt": "2026-12-04T03:27:40.087Z",
+ "generatedAt": "2026-12-04T04:48:07.989Z",
+ "lastSuccessAt": "2026-12-04T04:48:07.989Z",
  "days": {
   "2026-12-03": {
    "slots": [
@@ -163,7 +163,7 @@
    ],
    "scheduleUpdatedAt": "2026-12-03T19:47:00.000Z",
    "firstSeenAt": "2026-12-03T19:58:46.522Z",
-   "confirmedAt": "2026-12-04T03:27:40.087Z"
+   "confirmedAt": "2026-12-04T04:48:07.989Z"
   }
  },
  "sources": [
@@ -172,9 +172,9 @@
    "name": "OE_OUTAGE_DATA (данные Харьковобленерго)",
    "url": "https://raw.githubusercontent.com/yaroslav2901/OE_OUTAGE_DATA/main/data/Kharkivoblenerho.json",
    "independent": false,
-   "lastAttemptAt": "2026-12-04T03:27:40.087Z",
-   "lastSuccessAt": "2026-12-04T03:27:40.087Z",
-   "lastAcceptedAt": "2026-12-04T03:27:40.087Z",
+   "lastAttemptAt": "2026-12-04T04:48:07.989Z",
+   "lastSuccessAt": "2026-12-04T04:48:07.989Z",
+   "lastAcceptedAt": "2026-12-04T04:48:07.989Z",
    "sourceParsedAt": "2026-12-03T22:00:29.788Z",
    "sourceToday": "2026-12-04",
    "scheduleUpdatedAt": "2026-12-03T22:00:00.000Z",
@@ -183,5 +183,5 @@
    "message": ""
   }
  ],
- "lastAcceptedAt": "2026-12-04T03:27:40.087Z"
+ "lastAcceptedAt": "2026-12-04T04:48:07.989Z"
 }
