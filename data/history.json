@@ -2,6 +2,40 @@
  "schema": 1,
  "entries": [
   {
+   "detectedAt": "2026-12-09T20:26:34.403Z",
+   "checkedBefore": "2026-12-09T19:06:21.692Z",
+   "date": "2026-12-10",
+   "scheduleUpdatedAt": "2026-12-09T19:21:00.000Z",
+   "type": "added",
+   "after": [
+    {
+     "from": "00:00",
+     "to": "06:00",
+     "state": "on"
+    },
+    {
+     "from": "06:00",
+     "to": "09:30",
+     "state": "off"
+    },
+    {
+     "from": "09:30",
+     "to": "10:00",
+     "state": "on"
+    },
+    {
+     "from": "10:00",
+     "to": "16:30",
+     "state": "off"
+    },
+    {
+     "from": "16:30",
+     "to": "24:00",
+     "state": "on"
+    }
+   ]
+  },
+  {
    "detectedAt": "2026-12-08T20:29:30.407Z",
    "checkedBefore": "2026-12-08T19:35:38.980Z",
    "date": "2026-12-09",
