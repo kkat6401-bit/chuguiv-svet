@@ -3,81 +3,9 @@
  "queue": "4.1",
  "locality": "Чугуев",
  "tz": "Europe/Kyiv",
- "generatedAt": "2026-12-26T18:28:02.617Z",
- "lastSuccessAt": "2026-12-26T18:28:02.617Z",
+ "generatedAt": "2026-12-26T22:17:27.672Z",
+ "lastSuccessAt": "2026-12-26T22:17:27.672Z",
  "days": {
-  "2026-12-25": {
-   "slots": [
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "off",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on",
-    "on"
-   ],
-   "intervals": [
-    {
-     "from": "00:00",
-     "to": "13:30",
-     "state": "on"
-    },
-    {
-     "from": "13:30",
-     "to": "17:00",
-     "state": "off"
-    },
-    {
-     "from": "17:00",
-     "to": "24:00",
-     "state": "on"
-    }
-   ],
-   "scheduleUpdatedAt": "2026-12-24T18:42:00.000Z",
-   "firstSeenAt": "2026-12-24T21:00:45.356Z",
-   "confirmedAt": "2026-12-25T20:36:58.115Z"
-  },
   "2026-12-26": {
    "slots": [
     "on",
@@ -139,6 +67,78 @@
    "scheduleUpdatedAt": "2026-12-25T19:04:00.000Z",
    "firstSeenAt": "2026-12-25T20:36:58.115Z",
    "confirmedAt": "2026-12-26T18:28:02.617Z"
+  },
+  "2026-12-27": {
+   "slots": [
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on"
+   ],
+   "intervals": [
+    {
+     "from": "00:00",
+     "to": "18:00",
+     "state": "on"
+    },
+    {
+     "from": "18:00",
+     "to": "20:00",
+     "state": "off"
+    },
+    {
+     "from": "20:00",
+     "to": "24:00",
+     "state": "on"
+    }
+   ],
+   "scheduleUpdatedAt": "2026-12-26T22:02:00.000Z",
+   "firstSeenAt": "2026-12-26T22:17:27.672Z",
+   "confirmedAt": "2026-12-26T22:17:27.672Z"
   }
  },
  "sources": [
@@ -147,16 +147,16 @@
    "name": "OE_OUTAGE_DATA (данные Харьковобленерго)",
    "url": "https://raw.githubusercontent.com/yaroslav2901/OE_OUTAGE_DATA/main/data/Kharkivoblenerho.json",
    "independent": false,
-   "lastAttemptAt": "2026-12-26T18:28:02.617Z",
-   "lastSuccessAt": "2026-12-26T18:28:02.617Z",
-   "lastAcceptedAt": "2026-12-26T18:28:02.617Z",
-   "sourceParsedAt": "2026-12-25T22:02:58.093Z",
-   "sourceToday": "2026-12-26",
-   "scheduleUpdatedAt": "2026-12-25T22:02:00.000Z",
-   "newestDate": "2026-12-26",
+   "lastAttemptAt": "2026-12-26T22:17:27.672Z",
+   "lastSuccessAt": "2026-12-26T22:17:27.672Z",
+   "lastAcceptedAt": "2026-12-26T22:17:27.672Z",
+   "sourceParsedAt": "2026-12-26T22:02:08.548Z",
+   "sourceToday": "2026-12-27",
+   "scheduleUpdatedAt": "2026-12-26T22:02:00.000Z",
+   "newestDate": "2026-12-27",
    "status": "ok",
    "message": ""
   }
  ],
- "lastAcceptedAt": "2026-12-26T18:28:02.617Z"
+ "lastAcceptedAt": "2026-12-26T22:17:27.672Z"
 }
