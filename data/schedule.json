@@ -3,8 +3,8 @@
  "queue": "4.1",
  "locality": "Чугуев",
  "tz": "Europe/Kyiv",
- "generatedAt": "2026-12-28T10:28:12.183Z",
- "lastSuccessAt": "2026-12-28T10:28:12.183Z",
+ "generatedAt": "2026-12-28T21:01:07.075Z",
+ "lastSuccessAt": "2026-12-28T21:01:07.075Z",
  "days": {
   "2026-12-27": {
    "slots": [
@@ -158,7 +158,84 @@
    ],
    "scheduleUpdatedAt": "2026-12-27T18:38:00.000Z",
    "firstSeenAt": "2026-12-27T19:24:41.198Z",
-   "confirmedAt": "2026-12-28T10:28:12.183Z"
+   "confirmedAt": "2026-12-28T21:01:07.075Z"
+  },
+  "2026-12-29": {
+   "slots": [
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "off",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "on",
+    "off",
+    "off",
+    "off"
+   ],
+   "intervals": [
+    {
+     "from": "00:00",
+     "to": "10:00",
+     "state": "on"
+    },
+    {
+     "from": "10:00",
+     "to": "15:30",
+     "state": "off"
+    },
+    {
+     "from": "15:30",
+     "to": "22:30",
+     "state": "on"
+    },
+    {
+     "from": "22:30",
+     "to": "24:00",
+     "state": "off"
+    }
+   ],
+   "scheduleUpdatedAt": "2026-12-28T19:29:00.000Z",
+   "firstSeenAt": "2026-12-28T21:01:07.075Z",
+   "confirmedAt": "2026-12-28T21:01:07.075Z"
   }
  },
  "sources": [
@@ -167,16 +244,16 @@
    "name": "OE_OUTAGE_DATA (данные Харьковобленерго)",
    "url": "https://raw.githubusercontent.com/yaroslav2901/OE_OUTAGE_DATA/main/data/Kharkivoblenerho.json",
    "independent": false,
-   "lastAttemptAt": "2026-12-28T10:28:12.183Z",
-   "lastSuccessAt": "2026-12-28T10:28:12.183Z",
-   "lastAcceptedAt": "2026-12-28T10:28:12.183Z",
-   "sourceParsedAt": "2026-12-27T22:02:26.682Z",
+   "lastAttemptAt": "2026-12-28T21:01:07.075Z",
+   "lastSuccessAt": "2026-12-28T21:01:07.075Z",
+   "lastAcceptedAt": "2026-12-28T21:01:07.075Z",
+   "sourceParsedAt": "2026-12-28T19:29:05.571Z",
    "sourceToday": "2026-12-28",
-   "scheduleUpdatedAt": "2026-12-27T22:02:00.000Z",
-   "newestDate": "2026-12-28",
+   "scheduleUpdatedAt": "2026-12-28T19:29:00.000Z",
+   "newestDate": "2026-12-29",
    "status": "ok",
    "message": ""
   }
  ],
- "lastAcceptedAt": "2026-12-28T10:28:12.183Z"
+ "lastAcceptedAt": "2026-12-28T21:01:07.075Z"
 }
